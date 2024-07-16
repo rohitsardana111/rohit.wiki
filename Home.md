@@ -1,0 +1,6 @@
+Welcome to the rohit wiki!
+Understanding the world of[satta matka](https://sattamatkaom.in/),[madhur bazar](https://sattamatkaom.in/),kalyan matka and madhur satta and get victory with our free guessing
+Madhur Bazar
+Madhur Bazar is a popular matka game from India. Madhur Matka Madhur Bazar is also called the game of luck. Madhur Bazar is one of the profitable games which is also liked very much by the players. Players also get good profits from this. When you search the site of [satta matka](https://sattamatkaom.in/) on Google, you will also see our website which is Sattamatkaom.in. This is our website. Madhur Bazaar is one of the highly profitable games. It also increases the risk of losing money to the player, but still the player tries his luck.
+
+We will also tell you that whenever you play such a game, look carefully at the guessing. The guessing that we post on our website is almost 99% accurate, which provides a good experience to our players and earns good profits. In Madhur Bazar, when a person earns money in Kalyan Milan, Time Bazar panel chart and Madhur Day, when he wins, he is also called Satta King. When you join our website, you will get good profits. Our team does the guessing to get you profits. She is waiting for you and will not let you lose, we hope so
